@@ -1,0 +1,8 @@
+{
+  "date": "2026-06-28",
+  "fontStack": "Geist + Geist Mono via next/font",
+  "palette": "Tailwind v4 tokens extended with Hallmark light green OKLCH tokens",
+  "motion": "motion-cut project; CSS microinteractions only",
+  "spacing": "Tailwind v4 plus Hallmark 4pt token scale",
+  "framework": "Next.js 16 app router"
+}
